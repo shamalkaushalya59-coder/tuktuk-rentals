@@ -1,0 +1,357 @@
+Create a modern, attractive, professional, and fully responsive Tuk-Tuk Rental Website for Sri Lanka using HTML5, CSS3, and vanilla JavaScript.
+
+The website should allow local and international tourists to explore, compare, and book tuk-tuks (three-wheelers) for traveling around Sri Lanka.
+
+The design should feel tropical, adventurous, trustworthy, and premium, with beautiful Sri Lankan travel photography.
+
+1. Website Design & Branding
+Create a modern tourism and vehicle rental website.
+Use a tropical color palette: dark green, emerald green, white, warm yellow, and orange.
+Use a clean and modern layout with rounded cards and attractive buttons.
+Add beautiful Sri Lankan landscapes, beaches, palm trees, and tuk-tuk photography.
+Use smooth animations, hover effects, and modern transitions.
+Make the entire website responsive on desktop, tablet, and mobile.
+Create a memorable brand identity and professional logo placeholder.
+Suggested brand name: "Ceylon Tuk Tuk Rentals".
+2. Navigation Bar
+
+Create a sticky navigation bar containing:
+
+Logo and brand name.
+Home
+About Us
+Our Tuk-Tuks
+Rental Packages
+Destinations
+How It Works
+Contact Us
+A prominent "Book Now" button.
+
+Additional requirements:
+
+Responsive hamburger menu.
+Smooth scrolling navigation.
+Highlight the active section.
+WhatsApp contact button.
+3. Hero Section
+
+Create an eye-catching hero section with a large background image of a colorful Sri Lankan tuk-tuk driving along a tropical coastal road.
+
+Main heading:
+
+"Explore Sri Lanka Your Way!"
+
+Subtitle:
+
+"Rent a Tuk-Tuk and Experience the Freedom of Exploring the Beautiful Island of Sri Lanka."
+
+Include:
+
+"Book Your Tuk-Tuk" CTA button.
+"Explore Our Vehicles" CTA button.
+Small trust indicators:
+Easy Booking
+Affordable Prices
+Islandwide Adventures
+Friendly Support
+
+Add a modern booking search widget directly in the hero section.
+
+4. Quick Booking Section
+
+Create an interactive booking form with:
+
+Pickup location.
+Drop-off location.
+Pickup date.
+Return date.
+Pickup time.
+Rental duration.
+Number of passengers.
+Search Availability button.
+
+Include popular pickup locations:
+
+Colombo
+Negombo
+Katunayake Airport
+Kandy
+Galle
+Ella
+Mirissa
+Hikkaduwa
+
+Use JavaScript to validate the form and calculate the rental duration.
+
+5. About Us Section
+
+Introduce the rental company with a professional description.
+
+Heading: "Discover Sri Lanka with Complete Freedom."
+
+Include:
+
+Company introduction.
+Why choose our tuk-tuk rental service.
+Professional customer support.
+Well-maintained vehicles.
+Affordable rental rates.
+Flexible rental options.
+Customer satisfaction.
+
+Add a beautiful image of a tourist driving a tuk-tuk in Sri Lanka.
+
+6. Our Tuk-Tuk Fleet
+
+Create a beautiful vehicle listing section with modern rental cards.
+
+Each vehicle card should display:
+
+Tuk-tuk image.
+Vehicle name.
+Model and year.
+Passenger capacity.
+Fuel type.
+Transmission type.
+Luggage capacity.
+Daily rental price in LKR.
+Availability status.
+"View Details" button.
+"Book Now" button.
+
+Include vehicle categories:
+
+Standard Tuk-Tuk
+Premium Tuk-Tuk
+Tourist Tuk-Tuk
+Family-Friendly Tuk-Tuk
+
+Add vehicle filters:
+
+All Vehicles
+Standard
+Premium
+Family
+
+Use realistic sample data that can easily be replaced with actual vehicle information and prices.
+
+7. Rental Packages & Pricing
+
+Create attractive pricing cards for different rental durations.
+
+Include:
+
+Daily Rental
+3-Day Rental
+Weekly Rental
+Monthly Rental
+
+Each pricing card should include:
+
+Price in LKR.
+Rental duration.
+Included benefits.
+Mileage policy.
+Insurance information placeholder.
+Security deposit information.
+Book Now button.
+
+Allow administrators to update prices easily.
+
+Clearly explain any additional charges and rental conditions. Do not advertise insurance or inclusions that have not actually been confirmed.
+
+8. How It Works Section
+
+Create a simple four-step booking process.
+
+Step 1: Choose Your Tuk-Tuk. Step 2: Select Your Rental Dates. Step 3: Confirm Your Booking. Step 4: Pick Up Your Tuk-Tuk and Explore Sri Lanka!
+
+Use attractive icons, connecting lines, and subtle animations.
+
+9. Explore Sri Lanka Destinations
+
+Create a travel inspiration section showcasing popular destinations.
+
+Include beautiful image cards for:
+
+Sigiriya Rock Fortress
+Ella
+Kandy
+Galle Fort
+Mirissa Beach
+Arugam Bay
+Nuwara Eliya
+Yala National Park
+Bentota
+Anuradhapura
+
+Each destination card should include:
+
+Destination image.
+Location name.
+Short description.
+Explore Destination button.
+10. Why Choose Us?
+
+Create a professional section highlighting:
+
+Affordable Rental Prices.
+Well-Maintained Tuk-Tuks.
+Flexible Rental Periods.
+Easy Online Booking.
+Friendly Customer Support.
+Convenient Pickup Locations.
+Transparent Pricing.
+Memorable Travel Experiences.
+
+Use modern icons and animated cards.
+
+11. Booking Details Page / Modal
+
+When customers click "Book Now", open a professional booking form or modal.
+
+Include:
+
+Selected tuk-tuk.
+Customer full name.
+Email address.
+WhatsApp number.
+Nationality.
+Passport number (only if required for the actual rental process).
+Pickup location.
+Drop-off location.
+Pickup date.
+Return date.
+Special requests.
+Estimated rental cost.
+Booking confirmation button.
+
+Use JavaScript validation.
+
+After submission, display a booking confirmation message.
+
+Important: Clearly distinguish a booking request from a confirmed reservation. Actual booking storage and confirmation require a backend or connected booking service.
+
+12. Customer Reviews & Testimonials
+
+Create a modern customer review section featuring:
+
+Customer photos or avatars.
+Customer names.
+Country.
+Star ratings.
+Review descriptions.
+JavaScript-powered testimonial slider.
+
+Use sample testimonials clearly identified as demonstration content until real customer reviews are available.
+
+13. FAQ Section
+
+Create an interactive accordion FAQ section.
+
+Include questions such as:
+
+What documents are required to rent a tuk-tuk in Sri Lanka?
+Can tourists drive tuk-tuks in Sri Lanka?
+Do I need a special driving permit?
+Is insurance included?
+Can I rent a tuk-tuk for one day?
+Can I pick up the tuk-tuk at Colombo Airport?
+Is a security deposit required?
+Can I travel around the entire island?
+What happens if the tuk-tuk breaks down?
+
+Provide clear answers and avoid making unsupported legal or insurance claims.
+
+14. Contact Us Section
+
+Create a professional contact section with:
+
+Contact form.
+Full name.
+Email.
+WhatsApp number.
+Subject.
+Message.
+Send Message button.
+
+Also include:
+
+Business phone number placeholder.
+WhatsApp number placeholder.
+Business email placeholder.
+Office address placeholder.
+Google Maps embed placeholder.
+Social media links.
+
+Add a floating WhatsApp chat button.
+
+15. Footer Section
+
+Include:
+
+Company logo.
+Short company description.
+Quick navigation links.
+Rental services.
+Popular destinations.
+Contact information.
+Social media icons.
+Terms and Conditions.
+Privacy Policy.
+Copyright information.
+16. JavaScript Features & Interactions
+
+Implement the following functionality using vanilla JavaScript:
+
+Mobile navigation menu.
+Smooth scrolling.
+Booking form validation.
+Date validation.
+Automatic rental duration calculation.
+Rental price estimation.
+Vehicle category filtering.
+Vehicle details modal.
+Booking modal.
+FAQ accordion.
+Testimonial slider.
+Scroll reveal animations.
+Back-to-top button.
+WhatsApp direct chat link.
+Responsive interactive elements.
+17. Technical Requirements
+
+Use only:
+
+HTML5
+CSS3
+Vanilla JavaScript
+
+Create the following file structure:
+
+/tuk-tuk-rental-website index.html style.css script.js /images logo.png hero-tuktuk.jpg tuktuk-1.jpg tuktuk-2.jpg destinations/
+
+Technical standards:
+
+Use semantic HTML.
+Use CSS Flexbox and Grid.
+Use reusable CSS classes.
+Write clean and well-commented JavaScript.
+Use responsive media queries.
+Add SEO-friendly page titles and meta descriptions.
+Optimize images for fast loading.
+Ensure accessibility and keyboard navigation.
+Avoid unnecessary libraries and frameworks.
+18. Final Website Requirements
+Build a complete, professional, fully responsive website.
+Every button and interactive feature must work.
+Use realistic Sri Lankan tuk-tuk rental content.
+Display prices in Sri Lankan Rupees (LKR).
+Make the website suitable for international tourists.
+Use a professional tourism-inspired design.
+Include attractive images and modern animations.
+Ensure all pages and sections work correctly on mobile devices.
+
+Most importantly, create a website that looks like a real, established Sri Lankan tuk-tuk rental business, not a basic HTML template.
+
+Final deliverable: Provide the complete working source code for index.html, style.css, and script.js separately. Ensure all three files work together without errors.
